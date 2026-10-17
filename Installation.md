@@ -1,6 +1,6 @@
 # Installing ZoomArc on Windows
 
-**To install ZoomArc, download `ZoomArc.Setup.0.12.0.exe` from the [latest release](https://github.com/prashantGit24/ZoomArc/releases/latest) and run it — or download the portable `ZoomArc.0.12.0.exe` and run it without installing.** ZoomArc runs on 64-bit Windows 10 (version 2004 or newer) and Windows 11.
+**To install ZoomArc, download `ZoomArc.Setup.0.12.1.exe` from the [latest release](https://github.com/prashantGit24/ZoomArc/releases/latest) and run it — or download the portable `ZoomArc.0.12.1.exe` and run it without installing.** ZoomArc runs on 64-bit Windows 10 (version 2004 or newer) and Windows 11.
 
 ## System requirements
 

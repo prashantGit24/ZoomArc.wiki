@@ -20,12 +20,12 @@ It's built for **product demos, software tutorials, walkthroughs, bug reports an
 |---|---|
 | **What it is** | Screen recorder + automatic zoom editor |
 | **Platform** | Windows 10 (version 2004 / build 19041) or newer, 64-bit |
-| **Latest version** | 0.12.0 ([release notes](Release-Notes)) |
+| **Latest version** | 0.12.1 ([release notes](Release-Notes)) |
 | **Price** | Free for personal and other non-commercial use ([license](https://github.com/prashantGit24/ZoomArc/blob/main/LICENSE.md)) |
 | **Recording** | Full screen or a single window, true 60 fps, hardware H.264 |
 | **Cursor** | Recorded as data (not baked into the video), replayed 1:1 or smoothed |
 | **Zoom** | Automatic zoom-on-click with a cursor-following camera, fully editable |
-| **Export** | MP4 (H.264), MOV (ProRes 4444, transparent), WebM (VP9), MKV (FFV1, lossless), PNG sequence |
+| **Export** | MP4 (H.264), MOV (ProRes 4444, transparent), WebM (VP9 — opaque or transparent), MKV (FFV1, lossless), PNG sequence |
 | **Extras** | Webcam overlay, microphone, backgrounds, text, shapes, images, 44 keyboard shortcuts |
 
 ## Key features
@@ -58,7 +58,7 @@ MP4 for YouTube, LinkedIn, X/Twitter and websites; vertical 9:16 for Shorts, Ree
 
 ## Quick start
 
-1. **[Download](https://github.com/prashantGit24/ZoomArc/releases/latest)** `ZoomArc.Setup.0.12.0.exe` (installer) or `ZoomArc.0.12.0.exe` (portable) and run it.
+1. **[Download](https://github.com/prashantGit24/ZoomArc/releases/latest)** `ZoomArc.Setup.0.12.1.exe` (installer) or `ZoomArc.0.12.1.exe` (portable) and run it.
 2. Pick a **display** or **window**, optionally a camera and microphone, then click **Record**.
 3. Do your demo. Stop with the **Stop recording** button or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd> from any app.
 4. The editor opens with zooms already added around your clicks — adjust anything you like.

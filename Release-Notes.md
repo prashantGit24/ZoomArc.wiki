@@ -1,6 +1,14 @@
 # ZoomArc Release Notes
 
-**The latest version is ZoomArc 0.12.0 (7 October 2026)** — [download it here](https://github.com/prashantGit24/ZoomArc/releases/latest). The complete history is in [CHANGELOG.md](https://github.com/prashantGit24/ZoomArc/blob/main/CHANGELOG.md).
+**The latest version is ZoomArc 0.12.1 (17 October 2026)** — [download it here](https://github.com/prashantGit24/ZoomArc/releases/latest). The complete history is in [CHANGELOG.md](https://github.com/prashantGit24/ZoomArc/blob/main/CHANGELOG.md).
+
+## 0.12.1 — transparent-export fixes
+
+- **Transparent formats now explain what they need**: picking MOV, MKV or PNG sequence while the background is solid shows **"Background isn't transparent"** with a one-click **Make transparent** button.
+- **No more accidental black backgrounds**: turning the background transparent switches export to MOV automatically, and exporting transparency as MP4 asks first.
+- **Checkerboard preview** behind transparent areas.
+- **New format: WebM · VP9 (transparent)** — plays with transparency in Chrome, Edge, OBS and web pages.
+- Verified real alpha in MOV (ProRes 4444), MKV (FFV1), PNG sequence and transparent WebM exports.
 
 ## 0.12.0 — the precision-recording release
 

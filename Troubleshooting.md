@@ -23,6 +23,12 @@ Click **Refresh sources**. ZoomArc 0.12.0+ lists every monitor directly from Win
 ## The cursor doesn't line up with the screen
 Recordings made with 0.12.0+ use a shared hardware clock for cursor and video and are exact. Takes recorded with older versions keep their original timing. Check that **Cursor → Smoothing** is at 0% for exact motion.
 
+## My transparent export isn't transparent
+- Make sure **Background → Transparent** is selected — a transparent *format* only keeps transparency the background already has. The preview shows a checkerboard when it's set.
+- Use a transparent format: MOV, WebM (transparent), MKV or PNG sequence. MP4 and regular WebM turn the background black.
+- If a MOV looks black in Windows' video player, the file is still transparent — check it in DaVinci Resolve, Premiere Pro, After Effects or OBS, or export WebM (transparent) and open it in Chrome.
+- Update to 0.12.1 or newer for the **Make transparent** button, automatic format switching, the checkerboard preview and transparent WebM.
+
 ## The exported video shows a different cursor
 Update to 0.12.0 or newer — older versions exported the built-in arrow instead of your custom cursor image.
 

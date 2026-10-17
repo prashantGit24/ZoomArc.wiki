@@ -40,13 +40,16 @@ Yes. Choose it under **Windows** on the recorder screen. ZoomArc keeps the curso
 Click **Stop recording**, or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd> from any app.
 
 ## What export formats does ZoomArc support?
-MP4 (H.264), MOV (ProRes 4444, transparent), WebM (VP9), MKV (FFV1, lossless, transparent) and PNG sequence (transparent), at source resolution, 1080p, 1440p or 4K. See [Export](Export).
+MP4 (H.264), MOV (ProRes 4444, transparent), WebM (VP9, plus a transparent version), MKV (FFV1, lossless, transparent) and PNG sequence (transparent), at source resolution, 1080p, 1440p or 4K. See [Export](Export).
 
 ## Can I make vertical videos for Shorts, Reels or TikTok?
 Yes. Set the aspect ratio to **9:16** in the editor header; the recording is fitted into the vertical frame without stretching.
 
 ## Can I export with a transparent background?
-Yes. Set the background to **Transparent** and export as MOV, MKV or PNG sequence.
+Yes. Set the background to **Transparent** (the preview shows a checkerboard) and export as MOV, WebM (transparent), MKV or PNG sequence. Choosing a transparent format alone isn't enough — the background must be transparent too; ZoomArc 0.12.1+ shows a one-click **Make transparent** button if it isn't.
+
+## Why does my transparent MOV look black?
+Windows' built-in video players often show transparent areas as black. The file is still transparent — open it in DaVinci Resolve, Premiere Pro, After Effects or OBS, or export **WebM (transparent)** and open it in Chrome.
 
 ## Where are my recordings saved?
 In ZoomArc's data folder (usually `%APPDATA%\ZoomArc\takes`). Click **Show in folder** on the recorder screen to open it.

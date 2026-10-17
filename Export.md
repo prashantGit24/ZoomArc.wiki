@@ -9,10 +9,25 @@
 | **MP4** | H.264 (4:4:4) | YouTube, LinkedIn, X/Twitter, websites, sharing | — |
 | **MOV** | ProRes 4444 XQ, lossless | Professional editing (Premiere Pro, Final Cut, DaVinci Resolve) | ✅ |
 | **WebM** | VP9 (4:4:4) | Web pages, smaller files | — |
+| **WebM (transparent)** | VP9 with alpha | Transparent overlays for web pages, OBS, Chrome/Edge — the easiest transparent format to preview | ✅ |
 | **MKV** | FFV1, lossless | Archiving, lossless intermediates | ✅ |
 | **PNG sequence** | One PNG per frame | Compositing in After Effects / Fusion | ✅ |
 
-For a transparent background, set **Background → Transparent** and choose MOV, MKV or PNG sequence. ZoomArc warns you if the chosen format can't keep transparency.
+## Exporting with a transparent background
+
+A transparent **format** only keeps transparency the **background** already has — you need both:
+
+1. Set **Background → Transparent**. The preview shows a checkerboard behind the areas that will be see-through.
+2. Choose a transparent format: **MOV**, **WebM (transparent)**, **MKV** or **PNG sequence**. (Turning the background transparent switches you to MOV automatically.)
+3. Click **Export**.
+
+ZoomArc helps you avoid the two common mistakes:
+- Pick a transparent format while the background is still solid → the header shows **"Background isn't transparent"** with a one-click **Make transparent** button.
+- Export a transparent background as MP4 or regular WebM → ZoomArc asks first, because those formats would turn the background black.
+
+> **Checking the result:** Windows' built-in video players often show a MOV's transparent areas as **black**, even though the file is transparent. Check it in DaVinci Resolve, Premiere Pro, After Effects or OBS — or export **WebM (transparent)** and open it in Chrome.
+>
+> In **Frame** mode the recording grows to fill the canvas while zoomed, so there's no transparent margin during zooms. Use **Video** mode to keep the margin throughout.
 
 ## Quality (MP4 and WebM)
 
